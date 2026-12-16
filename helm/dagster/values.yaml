@@ -906,7 +906,7 @@ redis:
   internal: false
   image:
     repository: "bitnamilegacy/redis"
-    tag: "6.0.16"
+    tag: "6.0.16@sha256:bb9c8742c0b2bb55efc519f625ceef452595d83c8be5f752e082ae221ab8c6bd"
     pullPolicy: IfNotPresent
 
   usePassword: false
