@@ -15,7 +15,7 @@ services:
       retries: 5
 
   redis:
-    image: redis:7.2
+    image: redis:7.2@sha256:8ee762cfc4d740ebe5f1371b108487a129cf5fd68b40156d183fc17f0ae512dc
     command: /bin/sh -c 'redis-server --appendonly yes --requirepass $${REDIS_PASSWORD}'
     ports:
       - "6379:6379"
